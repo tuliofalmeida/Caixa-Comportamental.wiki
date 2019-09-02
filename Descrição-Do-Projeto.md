@@ -1,4 +1,4 @@
-# 1. Requisitos da Tarefa
+# 1. Regras de Negócio
 Elaboração de duas rotinas diferentes, que executem as funções da caixa comportamental de maneira controlada.
 
 **1.1 TRAINING:**
@@ -8,6 +8,14 @@ Nessa rotina será realizado um protocolo fixo de liberação de recompensa, cha
 **1.2 REACTIVATION:**
 
 Nessa rotina será utilizado um sistema de recompensa chamado Variable Reward (VR5), em que o animal irá ganhar uma recompensa sempre que ele apertar a barra um número variável de vezes. O número médio de vezes deve ser 5, mas isso precisa ser randomicamente alterado para variar entre 3 e 7. Esse protocolo tem duração total de 20 minutos ou até o animal receber a recompensa 20 vezes.
+
+**1.3 TEST:**
+
+Rotina de teste, o usuário irá colocar o tempo limite da tarefa e qual barra esta ativa, computar quantas vezes o animal tocou na barra da esquerda e da direita. No final do teste deve gerar um relatório quantas de vezes o animal tocou na barra ativa e quantas vezes ele foi buscar a recompensa, sendo que não há recompensa nesta rotina.
+
+**1.4 MISSION:**
+
+O usuário irá definir o tempo limite da rotina e qual a barra ativa, irá ser liberada uma recompensa automaticamente a cada 30 segundos e quando pressionada a barra ativa a contagem irá reiniciar.
 
 # 2.0 Descrição do Projeto:
 
