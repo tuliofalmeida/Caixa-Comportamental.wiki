@@ -1,7 +1,7 @@
 # 1. Requisitos da Tarefa
 Elaboração de duas rotinas diferentes, que executem as funções da caixa comportamental de maneira controlada.
 
-* 1.1 TRAINING:
+## 1.1 TRAINING:
 
 Nessa rotina será realizado um protocolo fixo de liberação de recompensa, chamado Fixed Reward X (FRX), no qual o rato irá ganhar uma recompensa sempre que ele pressionar a alavanca correta. Esse protocolo tem duração de 30 minutos, ou até o rato ter ganhado 60 vezes a recompensa em um tempo menor que os 30 minutos. O x, representa o número de vezes que ele irá apertar a barra para receber a recompensa, mas sempre será um valor fixo até o final dessa rotina. O cliente solicita que esse número de vezes que o animal irá precisar apertar a barra seja um número editável, no qual ele possa alterar de acordo com diferentes tipos de treino em FRX (Ex.: 1, 3, 5, 10).
 
