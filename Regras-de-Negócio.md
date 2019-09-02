@@ -1,4 +1,4 @@
-# 1. Regras de Negócio
+# 1. Detalhamento do Cliente
 **Elaboração de duas rotinas diferentes, que executem as funções da caixa comportamental de maneira controlada.**
 
 **1.1 TRAINING:**
