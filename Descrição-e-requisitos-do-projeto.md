@@ -1,17 +1,17 @@
-#1. Requisitos da Tarefa
+# 1. Requisitos da Tarefa
 Elaboração de duas rotinas diferentes, que executem as funções da caixa comportamental de maneira controlada.
 
-##1.1 TRAINING:
+* 1.1 TRAINING:
 
 Nessa rotina será realizado um protocolo fixo de liberação de recompensa, chamado Fixed Reward X (FRX), no qual o rato irá ganhar uma recompensa sempre que ele pressionar a alavanca correta. Esse protocolo tem duração de 30 minutos, ou até o rato ter ganhado 60 vezes a recompensa em um tempo menor que os 30 minutos. O x, representa o número de vezes que ele irá apertar a barra para receber a recompensa, mas sempre será um valor fixo até o final dessa rotina. O cliente solicita que esse número de vezes que o animal irá precisar apertar a barra seja um número editável, no qual ele possa alterar de acordo com diferentes tipos de treino em FRX (Ex.: 1, 3, 5, 10).
 
-##1.2 REACTIVATION:
+* 1.2 REACTIVATION:
 
 Nessa rotina será utilizado um sistema de recompensa chamado Variable Reward (VR5), em que o animal irá ganhar uma recompensa sempre que ele apertar a barra um número variável de vezes. O número médio de vezes deve ser 5, mas isso precisa ser randomicamente alterado para variar entre 3 e 7. Esse protocolo tem duração total de 20 minutos ou até o animal receber a recompensa 20 vezes.
 
-#2.0 Descrição do Projeto:
+# 2.0 Descrição do Projeto:
 
-##2.1 Procedimento de início e fim das rotinas:
+* 2.1 Procedimento de início e fim das rotinas:
 
 No início de cada uma delas a luz geral da caixa e as barras devem ser ativadas, permanecendo ativas durante o procedimento e deve ser iniciado a contagem. No final das rotinas as luzes e barras devem ser desligadas.
 
