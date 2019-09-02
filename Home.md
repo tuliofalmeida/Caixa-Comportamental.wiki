@@ -20,7 +20,7 @@ O **Soinho** é uma aplicação python a ser executada em um modelo Raspberry (c
 - :snake: [Python]
 
 # Soinho
-* 1.1 Descrição e requisitos do projeto [Descrição e requisitos do projeto]
+* 1.1 [Descrição e requisitos do projeto]
 * 1.2 Como executar o projeto
 * 1.3 Como utilizar o projeto
 * 1.4 Como adicionar novas funcionalidades ao projeto
