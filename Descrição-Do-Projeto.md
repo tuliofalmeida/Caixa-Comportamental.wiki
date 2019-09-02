@@ -17,6 +17,8 @@ Rotina de teste, o usuário irá colocar o tempo limite da tarefa e qual barra e
 
 O usuário irá definir o tempo limite da rotina e qual a barra ativa, irá ser liberada uma recompensa automaticamente a cada 30 segundos e quando pressionada a barra ativa a contagem irá reiniciar.
 
+**OBS:** Para acessar as Regras de Negócio detalhadamente [Clique Aqui!]
+
 # 2.0 Descrição do Projeto:
 
 **2.1 Procedimento de início e fim das rotinas:**
@@ -47,3 +49,5 @@ Ao final do dia de experimentação, o cliente solicita que seja adicionada a fu
 # 4. PLUS
 - 1. Construção de uma interface gráfica para editar e iniciar cada uma das rotinas e colocar os “inputs”.
 - 2. Integrar uma câmera de infravermelho a esse sistema para que seja gravado um vídeo, sempre que for solicitado, de dentro da caixa do experimento. Esse arquivo deve ter uma descrição/nome associado com o mesmo da rotina que foi gerado.
+
+[Clique Aqui!]:https://github.com/tuliofalmeida/Caixa-Comportamental/wiki/Regras-de-Neg%C3%B3cio-(RN)
