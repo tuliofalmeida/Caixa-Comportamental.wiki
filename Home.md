@@ -20,8 +20,6 @@ A seguir, será fornecido algumas informações e orientações básicas a respe
 - `training`: *dedicada ao módulo que implementa os métodos da rotina "training".*
 - `reactivation`: *dedicada ao módulo que implementa os métodos da rotina "reactivation".*
 
-
-
 ## 1. Recursos necessários
 
 **IMPORTANTE:** Para contribuir com o **Soinho**, algumas ações devem ser realizadas para que tudo funcione corretamente. Primeiro certifique-se que você possuí instalados: 
