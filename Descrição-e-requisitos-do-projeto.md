@@ -37,5 +37,5 @@ Ao final do dia de experimentação, o cliente solicita que seja adicionada a fu
 * Número de vezes que a alavanca foi pressionada;
 * Qual alavanca estava ativa nesta rotina.
 # 4. PLUS
-** 1. Construção de uma interface gráfica para editar e iniciar cada uma das rotinas e colocar os “inputs”.
-** 2. Integrar uma câmera de infravermelho a esse sistema para que seja gravado um vídeo, sempre que for solicitado, de dentro da caixa do experimento. Esse arquivo deve ter uma descrição/nome associado com o mesmo da rotina que foi gerado.
+- 1. Construção de uma interface gráfica para editar e iniciar cada uma das rotinas e colocar os “inputs”.
+- 2. Integrar uma câmera de infravermelho a esse sistema para que seja gravado um vídeo, sempre que for solicitado, de dentro da caixa do experimento. Esse arquivo deve ter uma descrição/nome associado com o mesmo da rotina que foi gerado.
