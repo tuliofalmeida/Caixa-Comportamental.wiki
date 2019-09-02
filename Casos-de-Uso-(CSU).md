@@ -1,13 +1,60 @@
 ## Casos de Uso
 
-Casos de Uso | Descrição
+CSU01| Descrição
 ------------ | ---------
-Caso de Uso I| 
-Caso de Uso II|
-Caso de Uso III|
-Caso de Uso IV|
-Caso de Uso V|
-Caso de Uso VI|
-Caso de Uso VII|
-Caso de Uso VIII|
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+CSU02| Descrição
+------------ | ---------
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+CSU03| Descrição
+------------ | ---------
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+CSU04| Descrição
+------------ | ---------
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+CSU05| Descrição
+------------ | ---------
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+CSU06| Descrição
+------------ | ---------
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+CSU07| Descrição
+------------ | ---------
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+CSU08| Descrição
+------------ | ---------
+Sumário       | 
+Autor Principal|
+Condições|
+Regra Negócio|
+
+
 
