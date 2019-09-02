@@ -53,5 +53,5 @@ Ao final do dia de experimentação, o cliente solicita que seja adicionada a fu
 - 1. Construção de uma interface gráfica para editar e iniciar cada uma das rotinas e colocar os “inputs”.
 - 2. Integrar uma câmera de infravermelho a esse sistema para que seja gravado um vídeo, sempre que for solicitado, de dentro da caixa do experimento. Esse arquivo deve ter uma descrição/nome associado com o mesmo da rotina que foi gerado.
 
-[RN]: https://github.com/tuliofalmeida/Caixa-Comportamental/wiki/Regras-de-Neg%C3%B3cio-(RN)
-[CSU]: https://github.com/tuliofalmeida/Caixa-Comportamental/wiki/Casos-de-Uso-(CSU)
+[RN]: https://github.com/tuliofalmeida/Caixa-Comportamental/wiki/Tabela---RN
+[CSU]: https://github.com/tuliofalmeida/Caixa-Comportamental/wiki/Tabela---CSU
