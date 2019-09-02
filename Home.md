@@ -20,12 +20,14 @@ O **Soinho** é uma aplicação python a ser executada em um modelo Raspberry (c
 - :snake: [Python]
 
 # Soinho
-* 1.1 Descrição e requisitos do projeto
+* 1.1 Descrição e requisitos do projeto [Descrição e requisitos do projeto]
 * 1.2 Como executar o projeto
 * 1.3 Como utilizar o projeto
 * 1.4 Como adicionar novas funcionalidades ao projeto
 
 <!-- Links -->
+
+[Descrição e requisitos do projeto]: https://github.com/tuliofalmeida/Caixa-Comportamental/wiki/Descri%C3%A7%C3%A3o-Do-Projeto
 
 [Python 3.7]: https://www.python.org/downloads/
 [Git]: https://git-scm.com/
