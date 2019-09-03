@@ -17,7 +17,7 @@ Foram utilizados os seguintes sistemas no trabalho:
 * **Python**, toda a parte de software foi desenvolvida utilizando a linguagem Python, que é uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.
 * **Github**, com o intuito de desenvolver um software aberto e integrar a equipe de maneira mais fácil e prática, decidimos utilizar o Github. GitHub é uma plataforma de hospedagem de código-fonte com controle de versão usando o Git. Ele permite que programadores, utilitários ou qualquer usuário cadastrado na plataforma contribuam em projetos privados e/ou Open Source de qualquer lugar do mundo
 
-##Como acessar o nosso SSH?
+## Como acessar o nosso SSH?
 * IP: 10.1.1.189
 * Port: 22
 * Username: ramonhypolito
