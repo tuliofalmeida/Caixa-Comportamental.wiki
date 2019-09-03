@@ -10,8 +10,8 @@ Secure Shell é um protocolo de rede criptográfico para operação de serviços
 
 Para desenvolvimento optou-se por utilizar o microcomputador Raspberry PI 3 - Módulo B (detalhes em [Raspberry]). Utilizamos o sistema operacional **Linux**, a proposta do Linux é oferecer um sistema que qualquer pessoa possa utilizar sem dificuldades, independentemente de nacionalidade, nível de conhecimento ou limitações físicas. O sistema é constituído principalmente por software livre e deve também isento de qualquer taxa. Esta escolha foi realizada por possibilitar uma variedade de recursos para que seja possível desacoplar a caixa do sistema disponibilizado pelo fabricante.
 
-<img align="left" hspace="45" src="https://cdn.iconscout.com/icon/free/png-256/raspberry-pi-4-599381.png">
-<img align="right" hspace="30" src="http://vectorlogofree.com/wp-content/uploads/2014/08/37737-linux-penguin-icon-vector-icon-vector-eps.png">
+<img align="left" hspace="47" src="https://cdn.iconscout.com/icon/free/png-256/raspberry-pi-4-599381.png">
+<img align="right" hspace="32" src="http://vectorlogofree.com/wp-content/uploads/2014/08/37737-linux-penguin-icon-vector-icon-vector-eps.png">
 
  Foi utilizado os seguintes sistrenasb
 docker para virtualization todos os box 
