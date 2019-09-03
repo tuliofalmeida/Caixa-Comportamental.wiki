@@ -20,6 +20,7 @@ Foram utilizados os seguintes sistemas no trabalho:
 <img align="left" hspace="47" src="https://raw.githubusercontent.com/NLDev/GitHub-Commit-Streak/master/.img/git.png">
 <img align="right" hspace="32" src="https://codeverdict.files.wordpress.com/2017/04/cropped-black-white-metro-python-icon.png">
 
+
 ## Como acessar o nosso SSH?
 * IP: 10.1.1.189
 * Port: 22
