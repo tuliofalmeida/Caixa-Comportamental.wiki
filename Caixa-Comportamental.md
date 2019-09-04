@@ -4,12 +4,34 @@ Conforme os estudos na área de cognição avançaram, uma grande variedade de a
 Nesse contexto, ela se constitui como uma nova alternativa no mercado não apenas consideravelmente menos dispendiosa, mas também muito mais versátil. Consiste em um sistema fechado cuja utilização permite a adequação a diferentes protocolos comportamentais além de ser ajustável para mais de um modelo animal (ratos ou pequenos primatas). Nesse panorama, portanto, o produto descrito surge sob a proposta de aprimoramento e barateamento das caixas comportamentais atuais e, assim, consagra-se competitivamente no mercado.
 
 ## **REFERÊNCIAS**
-Chance, P. (1999). Thorndike’s puzzle boxes and the origins of the experimental analysis of behavior. Journal of the Experimental Analysis of Behavior, 72, 433–440.
-Devarakonda, K., Nguyen, K. P., & Kravitz, A. V. (2016). ROBucket: A low cost operant chamber based on the Arduino microcontroller. Behavior Research Methods, 48, 503–509. 
-Oh, J., & Fitch, W. T. (2017). CATOS (Computer Aided Training/ Observing System): Automating animal observation and training. Behavior Research Methods, 49, 13–23. 
-Pineño, O. (2014). ArduiPod Box: A low-cost and open-source Skinner box using an iPod Touch and an Arduino microcontroller. Behavior Research Methods, 46, 196–205. 
-Remington, E. D., Osmanski, M. S., & Wang, X. (2012). An operant conditioning method for studying auditory behaviors in marmoset monkeys. PLoS ONE, 7, e47895. 
-Rizzi, G., Lodge, M. E., & Tan, K. R. (2016). Design and construction of a low-cost nose poke system for rodents. MethodsX, 3, 326–332. doi:10.1016/j.mex.2016.04.002
-Steurer, M. M., Aust, U., & Huber, L. (2012). The Vienna comparative cognition technology (VCCT): An innovative operant conditioning system for various species and experimental procedures. Behavior Research Methods, 44, 909–918. doi:10.3758/s13428-012-0198-9
-Takemoto, A., Izumi, A., Miwa, M., & Nakamura, K. (2011). Development of a compact and general-purpose experimental apparatus with a touch-sensitive screen for use in evaluating cognitive functions in common marmosets. Journal of Neuroscience Methods, 199, 82–86. 
+-[CHANCE, P.]
 
+-[DEVARAKONDA, K. et al.]
+
+-[OH, J. et al.]
+
+-[PINEÑO, O. et al.]
+
+-[REMINGTON, E. D. et al.]
+
+-[RIZZI, G. et al.]
+
+-[STEURER, M. M. et al.]
+
+-[TAKEMOTO, A. et al.]
+
+[CHANCE, P.]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284753/
+
+[DEVARAKONDA, K. et al.]: https://link.springer.com/article/10.3758/s13428-015-0603-2
+
+[OH, J. et al.]: https://www.ncbi.nlm.nih.gov/pubmed/26743195
+
+[PINEÑO, O. et al.]: https://www.ncbi.nlm.nih.gov/pubmed/23813238
+
+[REMINGTON, E. D. et al.]: https://www.ncbi.nlm.nih.gov/pubmed/23110123
+
+[RIZZI, G. et al.]: http://europepmc.org/abstract/med/27222822
+
+[STEURER, M. M. et al.]: https://link.springer.com/article/10.3758/s13428-012-0198-9
+
+[TAKEMOTO, A. et al.]: https://www.ncbi.nlm.nih.gov/pubmed/21549751
