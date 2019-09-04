@@ -4,21 +4,21 @@ Conforme os estudos na área de cognição avançaram, uma grande variedade de a
 Nesse contexto, ela se constitui como uma nova alternativa no mercado não apenas consideravelmente menos dispendiosa, mas também muito mais versátil. Consiste em um sistema fechado cuja utilização permite a adequação a diferentes protocolos comportamentais além de ser ajustável para mais de um modelo animal (ratos ou pequenos primatas). Nesse panorama, portanto, o produto descrito surge sob a proposta de aprimoramento e barateamento das caixas comportamentais atuais e, assim, consagra-se competitivamente no mercado.
 
 ## **REFERÊNCIAS**
--[CHANCE, P.]
+-[CHANCE, P.] (1999). Thorndike’s puzzle boxes and the origins of the experimental analysis of behavior. Journal of the Experimental Analysis of Behavior, 72, 433–440.
 
--[DEVARAKONDA, K. et al.]
+-[DEVARAKONDA, K. et al.] (2016). ROBucket: A low cost operant chamber based on the Arduino microcontroller. Behavior Research Methods, 48, 503–509. 
 
--[OH, J. et al.]
+-[OH, J. et al.] (2017). CATOS (Computer Aided Training/ Observing System): Automating animal observation and training. Behavior Research Methods, 49, 13–23. 
 
--[PINEÑO, O. et al.]
+-[PINEÑO, O. et al.] (2014). ArduiPod Box: A low-cost and open-source Skinner box using an iPod Touch and an Arduino microcontroller. Behavior Research Methods, 46, 196–205. 
 
--[REMINGTON, E. D. et al.]
+-[REMINGTON, E. D. et al.] (2012). An operant conditioning method for studying auditory behaviors in marmoset monkeys. PLoS ONE, 7, e47895. 
 
--[RIZZI, G. et al.]
+-[RIZZI, G. et al.] (2016). Design and construction of a low-cost nose poke system for rodents. MethodsX, 3, 326–332. doi:10.1016/j.mex.2016.04.002
 
--[STEURER, M. M. et al.]
+-[STEURER, M. M. et al.] (2012). The Vienna comparative cognition technology (VCCT): An innovative operant conditioning system for various species and experimental procedures. Behavior Research Methods, 44, 909–918. doi:10.3758/s13428-012-0198-9
 
--[TAKEMOTO, A. et al.]
+-[TAKEMOTO, A. et al.] (2011). Development of a compact and general-purpose experimental apparatus with a touch-sensitive screen for use in evaluating cognitive functions in common marmosets. Journal of Neuroscience Methods, 199, 82–86. 
 
 [CHANCE, P.]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1284753/
 
