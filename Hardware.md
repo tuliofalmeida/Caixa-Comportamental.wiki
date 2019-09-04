@@ -27,14 +27,6 @@ De acordo com as [Regras de Negócio](https://github.com/tuliofalmeida/Caixa-Com
 
 Vale salientar que a escolha deste Microcomputador se deu princialmente pelo fato do mesmo possuir **40 GPIO**, um poder muito bom de processamento, **1.2GHz**, e a sua principal vantagem, a de trabalhar com sistema operacional [Linux](https://pt.wikipedia.org/wiki/Linux), que nos possibilita uma vasta opção de recursos para o desenvolvimento do sistema e da [Infraestrutura](https://github.com/tuliofalmeida/Caixa-Comportamental/wiki/Infraestrutura).
 
-# Módulo Relé
-
-<div align="center"> <IMG WIDTH = 250 height = 150 SRC="https://http2.mlstatic.com/modulo-rele-8-canais-5v-arduino-arm-pic-avr-dsp-eletrnico-D_NQ_NP_873215-MLB25140126133_112016-F.jpg"></div>
-
-
-Para que fosse possível a desacoplação da caixa comportamental do sistema de Hardware e Software disponibilizados pelo fabricante, além da escolha Raspberry, foi necessário abstrair a forma de como os sensores, atuadores (inputs e outputs) se comportavam, para que assim, se tornasse possível a comunicação entre o GPIO do Raspberry e os demais componentes acoplados a caixa. Desta forma resolvemos optar pelo Módulo Relé de 8 Canais, que possibilita o controle chaveador de todos os componentes da caixa.
-
-# Metodologia
 
 
   
