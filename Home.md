@@ -2,6 +2,7 @@
 
 # Soinho Box - Caixa Comportamental
 Repositório dedicado ao projeto **Soinho's Box** 
+
 O Soinho's Box (Soinho Desenvolvedores®) é uma aplicação python a ser executada em um modelo Raspberry para automação de uma caixa comportamental.
 
 <img src="https://img.shields.io/static/v1.svg?style=flat-square&label=PYTHON&message=3.7.4&color=blue"/> <img src="https://img.shields.io/static/v1.svg?style=flat-square&label=VSCODE&message=1.37.1&color=green"/> <img src="https://img.shields.io/static/v1.svg?style=flat-square&label=Git&message=2.21.0&color=inactive"/>
